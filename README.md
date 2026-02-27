@@ -1,4 +1,4 @@
-# ip-seacrch-
+# ip-search-
 # 🔍 Sockets IP Toolkit
 
 <div align="center">
